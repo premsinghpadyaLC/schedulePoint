@@ -1,0 +1,91 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: url('../assets/backgrounds/office-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 10px;
+}
+
+h1, h2 { text-align: center; color: #1976d2; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 10px;
+}
+
+th {
+  background-color: #1976d2;
+  color: white;
+}
+
+td.shift {
+  background-color: #4caf50;
+  color: white;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+button {
+  padding: 5px 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-add { background: #9c27b0; color: white; }
+.btn-edit { background: #ff9800; color: white; }
+.btn-delete { background: #f44336; color: white; }
+
+/* Employee calendar */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.calendar-day {
+  background: #f0f0f0;
+  padding: 10px;
+  border-radius: 5px;
+  min-height: 120px;
+  position: relative;
+}
+
+.calendar-day.today {
+  border: 2px solid #1976d2;
+}
+
+.shift-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #4caf50;
+  color: white;
+  padding: 3px 5px;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-size: 0.9em;
+}
+
+.shift-item img {
+  width: 20px;
+  height: 20px;
+}

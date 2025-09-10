@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employer Shift Scheduler</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Employer Shift Scheduler</h1>
+
+<div class="form-container">
+  <label for="empName">Employee Name:</label>
+  <input type="text" id="empName" placeholder="e.g. John Doe">
+
+  <label for="department">Department:</label>
+  <select id="department">
+    <option value="Housekeeping">Housekeeping</option>
+    <option value="Restaurant">Restaurant</option>
+    <option value="Banquet">Banquet</option>
+    <option value="Front Desk">Front Desk</option>
+    <option value="Maintenance">Maintenance</option>
+    <option value="Kitchen">Kitchen</option>
+    <option value="Shuttle">Shuttle</option>
+  </select>
+
+  <label for="date">Date:</label>
+  <input type="date" id="date">
+
+  <label for="startTime">Start Time:</label>
+  <input type="time" id="startTime">
+
+  <label for="endTime">End Time:</label>
+  <input type="time" id="endTime">
+
+  <button class="btn-add" onclick="addShift()">Add Shift</button>
+</div>
+
+<h2>Current Shifts</h2>
+<table id="shiftTable">
+  <thead>
+    <tr>
+      <th>Employee</th>
+      <th>Department</th>
+      <th>Date</th>
+      <th>Start</th>
+      <th>End</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Shift rows generated here -->
+  </tbody>
+</table>
+</div>
+
+<script src="js/employer.js"></script>
+</body>
+</html>
